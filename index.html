@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery | Venkata Sulochana</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <h1><h1>Visual Journey</h1>
+        <p>Explore beautiful moments through my gallery</p></h1>
+    </header>
+
+
+    <!-- Filters -->
+    <div class="filters">
+
+        <button class="filter-btn active" data-filter="all">
+            All
+        </button>
+
+        <button class="filter-btn" data-filter="nature">
+            Nature
+        </button>
+
+        <button class="filter-btn" data-filter="travel">
+            Travel
+        </button>
+
+        <button class="filter-btn" data-filter="flowers">
+            Flowers
+        </button>
+
+    </div>
+
+
+    <!-- Gallery -->
+    <main class="gallery">
+
+        <div class="gallery-item" data-category="nature">
+            <img src="images/cristina-gottardi-iInYwn194Tk-unsplash.jpg" alt="Nature">
+
+            <div class="overlay">
+                <i class="fas fa-expand"></i>
+                <h3>Nature</h3>
+            </div>
+        </div>
+
+
+        <div class="gallery-item" data-category="travel">
+            <img src="images/akshat-jhingran-DPxaHIJwx7E-unsplash.jpg" alt="Travel">
+
+            <div class="overlay">
+                <i class="fas fa-expand"></i>
+                <h3>Travel</h3>
+            </div>
+        </div>
+
+
+        <div class="gallery-item" data-category="flowers">
+            <img src="images/moon-moons-opUuX0AVps4-unsplash.jpg" alt="Flowers">
+
+            <div class="overlay">
+                <i class="fas fa-expand"></i>
+                <h3>Flowers</h3>
+            </div>
+        </div>
+
+
+        <div class="gallery-item" data-category="nature">
+            <img src="images/istockphoto-913630474-612x612.webp" alt="Nature">
+
+            <div class="overlay">
+                <i class="fas fa-expand"></i>
+                <h3>Nature</h3>
+            </div>
+        </div>
+
+
+        <div class="gallery-item" data-category="travel">
+            <img src="images/istockphoto-1210372683-612x612.webp" alt="Travel">
+
+            <div class="overlay">
+                <i class="fas fa-expand"></i>
+                <h3>Travel</h3>
+            </div>
+        </div>
+
+
+        <div class="gallery-item" data-category="flowers">
+            <img src="images/mike-anderson-ytsYMo1ciWo-unsplash.jpg" alt="Flowers">
+
+            <div class="overlay">
+                <i class="fas fa-expand"></i>
+                <h3>Flowers</h3>
+            </div>
+        </div>
+
+    </main>
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">
+            <i class="fas fa-times"></i>
+        </button>
+
+        <button class="prev-btn" id="prevBtn">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <img id="lightboxImage" src="" alt="Preview">
+
+        <button class="next-btn" id="nextBtn">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+
+    <footer>
+        <p>
+            © 2026 Venkata Sulochana Korrapati |
+            CodeAlpha Image Gallery
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
